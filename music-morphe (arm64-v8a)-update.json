@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (patches 2.7.0.mpp)",
-  "versionCode": 31,
-  "zipUrl": "https://github.com/clumsy-cpu/fantastic-octo-doodle/releases/download/31/music-morphe-module-v9.35.54-arm64-v8a.zip",
+  "version": "v9.35.54 (patches 2.8.0.mpp)",
+  "versionCode": 33,
+  "zipUrl": "https://github.com/clumsy-cpu/fantastic-octo-doodle/releases/download/33/music-morphe-module-v9.35.54-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/clumsy-cpu/fantastic-octo-doodle/update/build.md"
 }
